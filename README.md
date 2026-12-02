@@ -1,153 +1,139 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=190&amp;color=0:0F172A,100:1D4ED8&amp;text=BALAJI%20N&amp;fontSize=64&amp;fontColor=FFFFFF&amp;fontAlignY=43&amp;desc=FULL-STACK%20DEVELOPER%20%2F%20PRODUCT%20BUILDER&amp;descSize=15&amp;descAlignY=72" alt="Balaji N — Full-stack developer and product builder" />  <h3>Design thoughtfully. Engineer reliably. Ship with purpose.</h3>  Full-stack Developer  ·  Co-founder at AngamTech  ·  Product Builder
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F172A,35:2563EB,70:7C3AED,100:EC4899&text=BALAJI%20N&fontSize=58&fontColor=FFFFFF&fontAlignY=37&desc=FULL-STACK%20DEVELOPER%20%2F%20PRODUCT%20BUILDER&descSize=17&descAlignY=60&animation=fadeIn" alt="Balaji N — Full-stack developer and product builder" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=1100&color=38BDF8&center=true&vCenter=true&width=680&lines=I+build+products+that+people+use.;From+interface+to+infrastructure.;Design.+Code.+Ship." alt="Animated developer introduction" />
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://balajiyadav.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balaji-bj-ln)
-[![AngamTech](https://img.shields.io/badge/AngamTech-7C3AED?style=for-the-badge&logo=buffer&logoColor=white)](https://angamtech.in)
-
+  <a href="https://balajiyadav.me"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/balaji-bj-ln"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://angamtech.in"><img src="https://img.shields.io/badge/AngamTech-0F172A?style=for-the-badge&amp;logoColor=white" alt="AngamTech" /></a>
 </div>
+About me
+I'm a full-stack developer and co-founder of AngamTech. I build digital products that connect thoughtful interfaces with dependable engineering — from the first design decision to deployment.
 
-<br/>
-
+My work spans web platforms, business management systems and custom software, with a focus on usability, maintainability and solving practical problems.
 <table>
-<tr>
-<td width="58%" valign="top">
-
-### <img src="https://img.shields.io/badge/01-ABOUT-2563EB?style=flat-square&labelColor=0F172A" alt="01 About" />
-
-I'm **Balaji N**, a full-stack developer and co-founder of **[AngamTech](https://angamtech.in)**.
-
-I build web platforms, business systems and digital products — from design and architecture through deployment.
-
-</td>
-<td width="42%" valign="top">
-
-### <img src="https://img.shields.io/badge/FOCUS-AREAS-7C3AED?style=flat-square&labelColor=0F172A" alt="Focus areas" />
-
-`Full-stack development`
-
-`Product engineering`
-
-`UI / UX`
-
-`Business automation`
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Product &amp; experience</strong><br /><br />
+      UI/UX design<br />
+      Product engineering<br />
+      Web &amp; mobile applications
+    </td>
+    <td width="50%" valign="top">
+      <strong>Engineering &amp; systems</strong><br /><br />
+      Full-stack development<br />
+      Application architecture<br />
+      Business process automation
+    </td>
+  </tr>
 </table>
-
-## <img src="https://img.shields.io/badge/02-FEATURED%20PROJECT-7C3AED?style=flat-square&labelColor=0F172A" alt="02 Featured project" />
-
-<div align="center">
-
-<a href="https://collegefynder.com">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=115&color=0:1D4ED8,100:7C3AED&text=CollegeFynder&fontSize=38&fontColor=FFFFFF&fontAlignY=42&desc=COLLEGE%20DISCOVERY%20PLATFORM&descSize=15&descAlignY=75" alt="CollegeFynder — college discovery platform" />
-</a>
-
-**[collegefynder.com](https://collegefynder.com)**
-
-</div>
-
-## <img src="https://img.shields.io/badge/03-SELECTED%20WORK-EC4899?style=flat-square&labelColor=0F172A" alt="03 Selected work" />
-
+Featured product
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### [Lead2Us ↗](https://lead2us.in)
-<sub>lead2us.in</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [VisionBridge ↗](https://visionbridge.in)
-<sub>visionbridge.in</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Risers Table ↗](https://riserstable.com)
-<sub>riserstable.com</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### [Shiva Shakthi Crackers ↗](https://www.shivashakthicrackers.com)
-<sub>shivashakthicrackers.com</sub>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### [Global Social Mission ↗](https://globalsocialmission.org)
-<sub>globalsocialmission.org</sub>
-
-</td>
-</tr>
+  <tr>
+    <td width="100%" valign="top">
+      <a href="https://collegefynder.com"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=135&amp;color=0:0F172A,100:1D4ED8&amp;text=CollegeFynder&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=COLLEGE%20DISCOVERY%20PLATFORM&amp;descSize=14&amp;descAlignY=74" alt="CollegeFynder — college discovery platform" /></a>
+      <h3>CollegeFynder</h3>
+      A digital platform focused on college discovery, helping students explore educational options.
+      <br /><br />
+      <code>EdTech</code> <code>Web Platform</code> <code>Product Development</code>
+      <br /><br />
+      <a href="https://collegefynder.com"><strong>Explore CollegeFynder ↗</strong></a>
+    </td>
+  </tr>
+</table>Selected work
+A selection of digital projects and websites.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / PROJECT</sub>
+      <h3><a href="https://lead2us.in">Lead2Us ↗</a></h3>
+      <sub>lead2us.in</sub><br /><br />
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / PROJECT</sub>
+      <h3><a href="https://visionbridge.in">VisionBridge ↗</a></h3>
+      <sub>visionbridge.in</sub><br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub>03 / PROJECT</sub>
+      <h3><a href="https://riserstable.com">Risers Table ↗</a></h3>
+      <sub>riserstable.com</sub><br /><br />
+    </td>
+    <td valign="top">
+      <sub>04 / PROJECT</sub>
+      <h3><a href="https://www.shivashakthicrackers.com">Shiva Shakthi Crackers ↗</a></h3>
+      <sub>shivashakthicrackers.com</sub><br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <sub>05 / PROJECT</sub>
+      <h3><a href="https://globalsocialmission.org">Global Social Mission ↗</a></h3>
+      <sub>globalsocialmission.org</sub><br /><br />
+    </td>
+    <td valign="top">
+      <sub>EXPLORE MORE</sub>
+      <h3><a href="https://balajiyadav.me">View my portfolio ↗</a></h3>
+      <sub>balajiyadav.me</sub><br /><br />
+    </td>
+  </tr>
 </table>
+What I build
+Area	Focus
+ERP systems	Integrated business operations and management workflows
+CRM platforms	Customer relationships, sales and pipeline management
+LMS platforms	Digital learning and educational management
+Custom software	Purpose-built applications and business automation
+Web & mobile	User-focused websites and cross-platform experiences
 
-## <img src="https://img.shields.io/badge/04-WHAT%20I%20BUILD-2563EB?style=flat-square&labelColor=0F172A" alt="04 What I build" />
 
+
+Technology stack
+<table>
+  <tr>
+    <td width="28%" valign="middle"><strong>Frontend &amp; design</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,figma&amp;perline=8" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS and Figma" /></td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Backend &amp; APIs</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=python,django,nodejs,nestjs,express,php&amp;perline=8" alt="Python, Django, Node.js, NestJS, Express and PHP" /></td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Data &amp; storage</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&amp;perline=8" alt="PostgreSQL, MongoDB and Redis" /></td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Mobile &amp; CMS</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,wordpress&amp;perline=8" alt="Flutter, Dart and WordPress" /></td>
+  </tr>
+  <tr>
+    <td valign="middle"><strong>Development tools</strong></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github,linux&amp;perline=8" alt="Docker, Git, GitHub and Linux" /></td>
+  </tr>
+</table>
+GitHub activity
 <div align="center">
-
-![ERP](https://img.shields.io/badge/ERP-1D4ED8?style=for-the-badge)
-![CRM](https://img.shields.io/badge/CRM-7C3AED?style=for-the-badge)
-![LMS](https://img.shields.io/badge/LMS-DB2777?style=for-the-badge)
-![Custom Software](https://img.shields.io/badge/Custom_Software-0F766E?style=for-the-badge)
-![Web & Mobile](https://img.shields.io/badge/Web_%26_Mobile-334155?style=for-the-badge)
-
-</div>
-
-## <img src="https://img.shields.io/badge/05-TECH%20STACK-7C3AED?style=flat-square&labelColor=0F172A" alt="05 Tech stack" />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=krish-bj&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=58A6FF&amp;point=58A6FF&amp;area=true&amp;area_color=1D4ED8&amp;hide_border=true&amp;hide_title=true" />
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=krish-bj&amp;bg_color=FFFFFF&amp;color=334155&amp;line=2563EB&amp;point=1D4ED8&amp;area=true&amp;area_color=DBEAFE&amp;hide_border=true&amp;hide_title=true" alt="GitHub contribution activity for krish-bj" />
+  </picture>  <a href="https://github.com/krish-bj?tab=repositories">Explore my repositories ↗</a>
+</div><!-- Optional: add GitHub statistics cards here if your stats service is reliable. -->
 <div align="center">
+  <h2>Let's build something useful.</h2>  Interested in product development, business software or building a better digital experience?
 
-**Frontend**
+  <a href="https://linkedin.com/in/balaji-bj-ln"><strong>Connect on LinkedIn</strong></a>
+ · 
+<a href="https://balajiyadav.me"><strong>Visit my portfolio</strong></a>
+ · 
+<a href="https://angamtech.in"><strong>AngamTech</strong></a>
+  
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,figma&perline=8" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind and Figma" />
 
-**Backend & Data**
+  <sub>DESIGN   /   ENGINEER   /   SHIP</sub>
 
-<img src="https://skillicons.dev/icons?i=python,django,nodejs,nestjs,express,postgres,mongodb,redis&perline=8" alt="Python, Django, Node.js, NestJS, Express, PostgreSQL, MongoDB and Redis" />
 
-**Platforms & Tools**
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,php,wordpress,docker,git,github,linux&perline=8" alt="Flutter, Dart, PHP, WordPress, Docker, Git, GitHub and Linux" />
-
-</div>
-
-## <img src="https://img.shields.io/badge/06-GITHUB%20ACTIVITY-EC4899?style=flat-square&labelColor=0F172A" alt="06 GitHub activity" />
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=krish-bj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krish-bj&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=krish-bj&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### Have a project in mind?
-
-[![Let's connect](https://img.shields.io/badge/LET'S_CONNECT-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/balaji-bj-ln)
-[![View portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://balajiyadav.me)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=krish-bj&style=flat-square&color=7C3AED&label=Profile+views" alt="Profile views" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F172A,35:2563EB,70:7C3AED,100:EC4899" alt="" />
-
+  <img src="https://komarev.com/ghpvc/?username=krish-bj&amp;style=flat-square&amp;color=1D4ED8&amp;label=Profile+views" alt="Profile views" />
+  <br /><br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=12&amp;section=footer&amp;color=0:0F172A,100:1D4ED8" alt="" />
 </div>
